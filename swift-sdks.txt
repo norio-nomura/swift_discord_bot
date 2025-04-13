@@ -1,0 +1,2 @@
+adc1087ae3b9876cb93c0d3ef057b61307b76068203a0bfca89d77aad08a12c2 https://download.swift.org/development/static-sdk/swift-DEVELOPMENT-SNAPSHOT-2026-12-01-a/swift-DEVELOPMENT-SNAPSHOT-2026-12-01-a_static-linux-0.1.0.artifactbundle.tar.gz
+3b59b921fe167d3233d266e7fcb432f46428a424f73997328a7cf1d227c187f8 https://download.swift.org/development/wasm-sdk/swift-DEVELOPMENT-SNAPSHOT-2026-12-01-a/swift-DEVELOPMENT-SNAPSHOT-2026-12-01-a_wasm.artifactbundle.tar.gz
