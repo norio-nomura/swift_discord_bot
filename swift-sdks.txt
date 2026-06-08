@@ -1,0 +1,2 @@
+84c02ce464eabbee635dceeafc4e93765b0c2c7e305b91d0ea7cb57bd0259ed8 https://download.swift.org/swift-6.4.x-branch/static-sdk/swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-12-18-a/swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-12-18-a_static-linux-0.1.0.artifactbundle.tar.gz
+2be1ea4c655ff1eb82681b744aef34d2af9c4c58354c659a73bdb41097502917 https://download.swift.org/swift-6.4.x-branch/wasm-sdk/swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-12-18-a/swift-6.4.x-DEVELOPMENT-SNAPSHOT-2026-12-18-a_wasm.artifactbundle.tar.gz
